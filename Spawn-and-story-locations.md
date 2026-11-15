@@ -6,18 +6,18 @@ Where you start, and where the game's story sites and ruins end up on the real E
 
 **Vanilla:** you start near the middle of the world, in a climate you choose on the **Player spawn and death** tab.
 
-**Earth:** **Map · Start** on the **Earth start** tab:
+**Earth:** **Earth · Start**, the last options of the same **Player spawn and death** tab, below Starting climate:
 - **Random place at the starting climate** (default): dry lowland somewhere on Earth whose real yearly mean temperature
   matches the starting climate you choose on the Player spawn and death tab. Each part of the world (western Europe, East Asia,
   sub-Saharan Africa, eastern North America and so on) gets an equal chance, so starts don't pile up in the big
   continental interiors. The same seed gives the same place.
 - **A capital city:** one of 36 capitals, from London, Paris and Riga to Cairo, Nairobi, Tokyo, Canberra, Washington,
   Lima and Buenos Aires. You start on the nearest dry, gentle land there.
-- **Coordinates below:** your own place, in **Map · Start coordinates**.
+- **Coordinates below:** your own place, in **Earth · Start coordinates**.
 
 ### Starting at your own coordinates
 
-Set **Map · Start** to **Coordinates below** and paste a place into **Map · Start coordinates**. Earth reads what
+Set **Earth · Start** to **Coordinates below** and paste a place into **Earth · Start coordinates**. Earth reads what
 Google Maps gives you:
 - the numbers it shows when you click a place: `56.949600, 24.105200`;
 - degrees, minutes and seconds: `56°56'58.6"N 24°06'18.7"E`;

@@ -37,8 +37,9 @@ and **Geology Additions**. See [Compatibility](Compatibility).
 1. **Create a world** and choose one of the **Earth** play styles. There is one for each scale: **Earth · 1:200**,
    **Earth · 1:100** (a good first world), **Earth · 1:50**, **Earth · 1:25** and **Earth · 1:10**. A smaller number is a
    bigger world: at 1:100 a block is about 100 m, at 1:10 about 10 m. See [The world](The-world).
-2. Open **Customize** to see the **Earth** tab (rocks, ores, plants and animals, rivers) and the **Earth start** tab
-   (where you begin: a random place, a capital city, or coordinates pasted from Google Maps). The defaults are a good
+2. Open **Customize** to see the **Earth** tab (rocks, ores, plants and animals, rivers). Where you begin (a random
+   place, a capital city, or coordinates pasted from Google Maps) is on the **Player spawn and death** tab, below
+   Starting climate. The defaults are a good
    start. Every choice is explained on [Settings](Settings).
 3. Play. Type `/earth` to see where you are: latitude, longitude, the real height and the climate. More on
    [Commands](Commands).
@@ -62,7 +63,7 @@ water.
 
 ## Version and problems
 
-This wiki describes **Earth 2.0.2**, with Cylinder World 1.1.1, Hydrology 0.6.2, Sea 0.6.1 and World Map 0.5.4. Earth 2.0
+This wiki describes **Earth 2.0.3**, with Cylinder World 1.1.1, Hydrology 0.6.2, Sea 0.6.1 and World Map 0.5.4. Earth 2.0
 makes new worlds only: worlds made with an Earth older than 2.0.0 aren't supported (see [Saves](Saves)).
 
 Report problems on Earth's Mod DB page. Say which Earth version you run, the world's scale and settings, where in the
