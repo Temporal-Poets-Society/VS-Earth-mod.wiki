@@ -19,6 +19,7 @@ config, a new world comes out vanilla with an error in the log, and a saved Eart
 | Mod | What it adds with Earth |
 | --- | --- |
 | **Sea** | Waves on the sea that follow Earth's wind (with Weather · Source: Earth's real climate); ships and vanilla boats ride them. Earth gives Sea its wind. Recommended. |
+| **[Ships](https://mods.vintagestory.at/ships)** | Build a caravel, sail her and live aboard, on Earth's real seas and coasts. She sails by Earth's wind (with Weather · Source: Earth's real climate), with Sea or without it. With Sea 0.6.0 or newer she also rides its waves; without it she lies on flat water. |
 | **World Map** | An atlas and minimap of the real Earth, drawn from Earth's terrain (in survival, the land you have seen), with real rivers, latitude and longitude, local time and the barometer. |
 | **Astra Terra for Earth** | A sky that follows the real longitudes: the sun rises in the east of the world first, local time differs from place to place, and the weather's afternoon showers follow the local sun. A new world then starts in the morning at its spawn (see [Settings](Settings)). Its `LongitudeAwareSun` setting must be on. |
 

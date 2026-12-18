@@ -20,8 +20,8 @@ does instead, and what that means for you.
   rapids where rivers fall steeply, water that stays put instead of flooding the map.
 - All three go on the server **and** on every client.
 
-Recommended or supported, not required: **Sea** (waves and ships follow Earth's wind), **World Map** (a map of the real
-Earth as you explore it), the **Floral Zones** packs, **Wildcraft Trees** with Herbarium, **Fauna of the Stone Age**
+Recommended or supported, not required: **Sea** (waves and ships follow Earth's wind), **Ships** (build a caravel and
+sail her by Earth's wind), **World Map** (a map of the real Earth as you explore it), the **Floral Zones** packs, **Wildcraft Trees** with Herbarium, **Fauna of the Stone Age**
 and **Geology Additions**. See [Compatibility](Compatibility).
 
 ## Install
